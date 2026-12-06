@@ -159,10 +159,10 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #e38c00; 
-  width: 56.007%;
+  width: 56.015%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 41.073%;
+  width: 41.065%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
   width: 0.945%;
@@ -251,7 +251,7 @@ div.ellipsis {
   <span class="lang">C#</span>
   <span class="percent">41.07%</span>
   <span class="size">21.6 MB</span>
-  <span class="lines">~732k lines</span>
+  <span class="lines">~731k lines</span>
   <span class="repos">41 repos</span>
 </li>
 <li style="animation-delay: 450ms;">
