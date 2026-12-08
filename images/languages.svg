@@ -159,16 +159,16 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #e38c00; 
-  width: 55.723%;
+  width: 55.702%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 41.372%;
+  width: 41.394%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
   width: 0.940%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 0.583%;
+  width: 0.582%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
   width: 0.578%;
@@ -229,7 +229,7 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">1.</span>
   <span class="lang">TSQL</span>
-  <span class="percent">55.72%</span>
+  <span class="percent">55.70%</span>
   <span class="size">29.5 MB</span>
   <span class="lines">~884k lines</span>
   <span class="repos">3 repos</span>
@@ -249,7 +249,7 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">2.</span>
   <span class="lang">C#</span>
-  <span class="percent">41.37%</span>
+  <span class="percent">41.39%</span>
   <span class="size">21.9 MB</span>
   <span class="lines">~741k lines</span>
   <span class="repos">41 repos</span>
