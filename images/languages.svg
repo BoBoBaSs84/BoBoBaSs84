@@ -153,37 +153,37 @@ div.ellipsis {
 
 <h2>Languages Used (By File Size)</h2>
 
-<div class="summary">17 languages · 52.7 MB · ~1.7M lines</div>
+<div class="summary">17 languages · 53 MB · ~1.7M lines</div>
 
 <div>
 <span class="progress">
 <span style="
   background-color: #e38c00; 
-  width: 56.015%;
+  width: 55.723%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 41.065%;
+  width: 41.372%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
-  width: 0.945%;
+  width: 0.940%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 0.586%;
+  width: 0.583%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 0.581%;
+  width: 0.578%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.151%;
+  width: 0.150%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 0.140%;
+  width: 0.139%;
 " class="progress-item"></span><span style="
   background-color: #012456; 
-  width: 0.128%;
+  width: 0.127%;
 " class="progress-item"></span><span style="
   background-color: #ec915c; 
-  width: 0.115%;
+  width: 0.114%;
 " class="progress-item"></span><span style="
   background-color: #555555; 
   width: 0.092%;
@@ -192,10 +192,10 @@ div.ellipsis {
   width: 0.063%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 0.040%;
+  width: 0.039%;
 " class="progress-item"></span><span style="
   background-color: #b07219; 
-  width: 0.038%;
+  width: 0.037%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
   width: 0.020%;
@@ -229,7 +229,7 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">1.</span>
   <span class="lang">TSQL</span>
-  <span class="percent">56.01%</span>
+  <span class="percent">55.72%</span>
   <span class="size">29.5 MB</span>
   <span class="lines">~884k lines</span>
   <span class="repos">3 repos</span>
@@ -249,9 +249,9 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">2.</span>
   <span class="lang">C#</span>
-  <span class="percent">41.07%</span>
-  <span class="size">21.6 MB</span>
-  <span class="lines">~731k lines</span>
+  <span class="percent">41.37%</span>
+  <span class="size">21.9 MB</span>
+  <span class="lines">~741k lines</span>
   <span class="repos">41 repos</span>
 </li>
 <li style="animation-delay: 450ms;">
@@ -289,7 +289,7 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">4.</span>
   <span class="lang">C++</span>
-  <span class="percent">0.59%</span>
+  <span class="percent">0.58%</span>
   <span class="size">316 KB</span>
   <span class="lines">~10k lines</span>
   <span class="repos">4 repos</span>
