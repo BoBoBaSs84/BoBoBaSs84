@@ -153,34 +153,34 @@ div.ellipsis {
 
 <h2>Languages Used (By File Size)</h2>
 
-<div class="summary">17 languages · 53 MB · ~1.7M lines</div>
+<div class="summary">17 languages · 53.1 MB · ~1.7M lines</div>
 
 <div>
 <span class="progress">
 <span style="
   background-color: #e38c00; 
-  width: 55.657%;
+  width: 55.568%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 41.082%;
+  width: 41.159%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
-  width: 0.939%;
+  width: 0.937%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 0.599%;
+  width: 0.598%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
-  width: 0.582%;
+  width: 0.581%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 0.270%;
+  width: 0.269%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
-  width: 0.227%;
+  width: 0.226%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.150%;
+  width: 0.168%;
 " class="progress-item"></span><span style="
   background-color: #012456; 
   width: 0.127%;
@@ -229,7 +229,7 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">1.</span>
   <span class="lang">TSQL</span>
-  <span class="percent">55.66%</span>
+  <span class="percent">55.57%</span>
   <span class="size">29.5 MB</span>
   <span class="lines">~884k lines</span>
   <span class="repos">3 repos</span>
@@ -249,9 +249,9 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">2.</span>
   <span class="lang">C#</span>
-  <span class="percent">41.08%</span>
-  <span class="size">21.8 MB</span>
-  <span class="lines">~736k lines</span>
+  <span class="percent">41.16%</span>
+  <span class="size">21.9 MB</span>
+  <span class="lines">~739k lines</span>
   <span class="repos">42 repos</span>
 </li>
 <li style="animation-delay: 450ms;">
@@ -369,10 +369,10 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">8.</span>
   <span class="lang">Shell</span>
-  <span class="percent">0.15%</span>
-  <span class="size">81.5 KB</span>
-  <span class="lines">~3.2k lines</span>
-  <span class="repos">5 repos</span>
+  <span class="percent">0.17%</span>
+  <span class="size">91.4 KB</span>
+  <span class="lines">~3.6k lines</span>
+  <span class="repos">6 repos</span>
 </li>
 <li style="animation-delay: 1350ms;">
   <svg 
