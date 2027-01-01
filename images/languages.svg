@@ -159,28 +159,28 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #e38c00; 
-  width: 55.273%;
+  width: 55.230%;
 " class="progress-item"></span><span style="
   background-color: #7355dd; 
-  width: 41.397%;
+  width: 41.420%;
 " class="progress-item"></span><span style="
   background-color: #336790; 
   width: 0.932%;
 " class="progress-item"></span><span style="
   background-color: #e34c26; 
-  width: 0.635%;
+  width: 0.654%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
   width: 0.578%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
-  width: 0.290%;
+  width: 0.293%;
 " class="progress-item"></span><span style="
   background-color: #f1e05a; 
   width: 0.230%;
 " class="progress-item"></span><span style="
   background-color: #89e051; 
-  width: 0.169%;
+  width: 0.168%;
 " class="progress-item"></span><span style="
   background-color: #012456; 
   width: 0.126%;
@@ -201,7 +201,7 @@ div.ellipsis {
   width: 0.037%;
 " class="progress-item"></span><span style="
   background-color: #384d54; 
-  width: 0.020%;
+  width: 0.019%;
 " class="progress-item"></span><span style="
   background-color: #C1F12E; 
   width: 0.002%;
@@ -229,7 +229,7 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">1.</span>
   <span class="lang">TSQL</span>
-  <span class="percent">55.27%</span>
+  <span class="percent">55.23%</span>
   <span class="size">29.5 MB</span>
   <span class="lines">~884k lines</span>
   <span class="repos">3 repos</span>
@@ -249,9 +249,9 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">2.</span>
   <span class="lang">C#</span>
-  <span class="percent">41.40%</span>
+  <span class="percent">41.42%</span>
   <span class="size">22.1 MB</span>
-  <span class="lines">~747k lines</span>
+  <span class="lines">~748k lines</span>
   <span class="repos">43 repos</span>
 </li>
 <li style="animation-delay: 450ms;">
@@ -289,9 +289,9 @@ div.ellipsis {
   ></path></svg>
   <span class="rank">4.</span>
   <span class="lang">HTML</span>
-  <span class="percent">0.64%</span>
-  <span class="size">347.3 KB</span>
-  <span class="lines">~8.5k lines</span>
+  <span class="percent">0.65%</span>
+  <span class="size">357.7 KB</span>
+  <span class="lines">~8.7k lines</span>
   <span class="repos">5 repos</span>
 </li>
 <li style="animation-delay: 750ms;">
@@ -330,7 +330,7 @@ div.ellipsis {
   <span class="rank">6.</span>
   <span class="lang">CSS</span>
   <span class="percent">0.29%</span>
-  <span class="size">158.4 KB</span>
+  <span class="size">160.2 KB</span>
   <span class="lines">~3.9k lines</span>
   <span class="repos">5 repos</span>
 </li>
